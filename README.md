@@ -10,6 +10,15 @@ This study investigates how lesion localization, peritumoral context, annotation
 
 The three research aims are to (1) compare rectangular and shape-based lesion representations at different context margins, (2) assess the downstream effect of using MedSAM masks instead of expert masks, and (3) identify uncertain predictions for expert review. Binary mask-only controls and descriptive morphology measurements investigate the discriminative information encoded in lesion annotations.
 
+## Project Demonstration
+
+[Watch the project demonstration video](./Video%20Project%20Demo.mp4)
+
+The video demonstrates the interactive Streamlit
+interface, MedSAM-based lesion segmentation,
+shape-context extraction, classification, and
+reliability-aware referral.
+
 ## Repository organization
 
 ```text
