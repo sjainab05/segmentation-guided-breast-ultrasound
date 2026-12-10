@@ -30,13 +30,14 @@ segmentation-guided-breast-ultrasound/
 ├── 01_BUSI_Dataset_Preparation.ipynb
 ├── 02_Experimental_Pipeline.ipynb
 ├── app_shape_context_robust.py
-├── data/                   # local dataset; download separately
-├── models/                 # local downloaded/generated checkpoints
-├── MedSAM/                 # local checkout of upstream implementation
-└── results/                # generated metadata, masks, metrics, figures
+├── Video Project Demo.mp4
+├── results/   # Published experimental results
+├── data/      # Local dataset; download separately
+├── models/    # Locally generated/downloaded checkpoints
+└── MedSAM/    # Local checkout of upstream implementation
 ```
 
-The two notebooks are the primary research implementation. The Streamlit script is the separately maintained final interface; use the original script from the project. Data, downloaded third-party source, and model weights are not included in the ordinary Git repository. The local folders are created as needed. Selected portable result CSVs may be included in `results/`.
+The two notebooks constitute the primary research implementation, while the Streamlit application provides an interactive inference interface. The demonstration video illustrates the complete user-facing workflow. Selected experimental results, per-image predictions, and morphological analyses are included in `results/` to support reproducibility. The dataset, pretrained model weights, generated checkpoints, and third-party source code are not distributed with this repository and must be obtained or generated locally following the instructions below.
 
 ## Installation
 
