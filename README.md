@@ -12,7 +12,7 @@ The three research aims are to (1) compare rectangular and shape-based lesion re
 
 ## Project Demonstration
 
-[Watch the project demonstration video](./Video%20Project%20Demo.mp4)
+[Download the project demonstration video](./Video%20Project%20Demo.mp4?raw=true)
 
 The video demonstrates the interactive Streamlit
 interface, MedSAM-based lesion segmentation,
