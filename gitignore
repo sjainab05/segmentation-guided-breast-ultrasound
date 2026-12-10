@@ -1,0 +1,28 @@
+# Local datasets and external repositories
+/data/
+/MedSAM/
+# Generated model checkpoints
+/models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+# Generated metadata with machine-specific paths and masks
+/results/medsam_masks/
+/results/*.pkl
+/results/BUSI_metadata.csv
+/results/BUSI_train*.csv
+/results/BUSI_val*.csv
+/results/BUSI_test*.csv
+# Keep portable result tables (e.g. final_BUSI_all_representation_results.csv)
+# Python/Jupyter environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

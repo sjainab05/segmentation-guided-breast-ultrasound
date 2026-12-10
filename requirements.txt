@@ -1,0 +1,32 @@
+# BUSI segmentation-guided breast ultrasound classification
+# Recommended Python: 3.10 or 3.11.
+# Install a matching PyTorch / torchvision build for your CUDA driver if using a GPU:
+# https://pytorch.org/get-started/locally/
+torch>=2.2
+torchvision>=0.17
+
+# Dataset preparation, preprocessing, training and evaluation
+numpy>=1.24,<3
+pandas>=2.0
+scikit-learn>=1.3
+scikit-image>=0.22
+scipy>=1.11
+opencv-python-headless>=4.8
+Pillow>=10
+matplotlib>=3.7
+
+# Jupyter notebooks
+jupyterlab>=4.0
+ipykernel>=6.25
+
+# Interactive Streamlit prototype
+# Streamlit 1.58.0 is recorded in Draft2.ipynb.
+streamlit==1.58.0
+streamlit-drawable-canvas[image]==0.10.0
+
+# MedSAM: clone the official repository into the project root (see notebook/README).
+# git clone https://github.com/bowang-lab/MedSAM.git
+# The notebook imports segment_anything from this local MedSAM checkout.
+# Download the MedSAM ViT-B checkpoint separately as models/medsam_vit_b.pth.
+# Except for the recorded Streamlit version, these are suggested compatibility
+# constraints, not an exact environment lockfile from the original training server.
